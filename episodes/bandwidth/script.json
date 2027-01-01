@@ -1,0 +1,455 @@
+{
+"title": "In This Town, Bandwidth Is a Real Band 🎺 #shorts",
+"caption": "Somebody on your team has a full orchestra and says they're slammed 🎻\nHow big is your band right now?\n\n#softwareengineer #corporatehumor #officelife #techhumor #workmemes",
+"thumb": [
+"WHO HAS",
+"BANDWIDTH?",
+"#4de8ff"
+],
+"cast": {
+"P": {
+"voice": "am_onyx",
+"speed": 1.05
+},
+"C": {
+"voice": "am_liam",
+"speed": 1.05
+},
+"A": {
+"voice": "bf_emma",
+"speed": 1.0
+},
+"D": {
+"voice": "bm_lewis",
+"speed": 0.95,
+"pitch": 1.06,
+"trim": 0.2
+},
+"B": {
+"voice": "am_michael",
+"speed": 1.08
+}
+},
+"lines": [
+{
+"v": "N",
+"text": "In this town, bandwidth is an actual band.",
+"gap": 0.16
+},
+{
+"v": "N",
+"text": "The less you work, the bigger your band.",
+"gap": 0.22
+},
+{
+"v": "N",
+"text": "Preston is a vice president. He has a full orchestra.",
+"gap": 0.25
+},
+{
+"v": "P",
+"text": "I'm completely slammed.",
+"gap": 0.4
+},
+{
+"v": "N",
+"text": "Colin is an agile coach. He has a jazz trio.",
+"gap": 0.2
+},
+{
+"v": "C",
+"text": "We don't plan. We improvise.",
+"gap": 0.35
+},
+{
+"v": "N",
+"text": "Astrid works at Spotify. She just streams hers.",
+"gap": 0.22
+},
+{
+"v": "A",
+"text": "Mine has ads.",
+"gap": 0.42
+},
+{
+"v": "N",
+"text": "And me? I do the work of four people. So I have Ned.",
+"gap": 0.3
+},
+{
+"v": "N",
+"text": "Ned plays the triangle.",
+"gap": 0.3
+},
+{
+"v": "D",
+"text": "I'm building up to something.",
+"gap": 0.5
+},
+{
+"v": "N",
+"text": "Friday. Four fifty-nine. My boss walks into the meeting.",
+"gap": 0.2
+},
+{
+"v": "B",
+"text": "Who's got some bandwidth?",
+"gap": 0.45
+},
+{
+"v": "N",
+"text": "The music stopped.",
+"gap": 0.4
+},
+{
+"v": "N",
+"text": "Preston hid ninety violins under the table.",
+"gap": 0.22
+},
+{
+"v": "N",
+"text": "Colin sat on his drummer.",
+"gap": 0.22
+},
+{
+"v": "N",
+"text": "Astrid pressed pause.",
+"gap": 0.35
+},
+{
+"v": "N",
+"text": "My boss looked around. He shrugged. He turned to leave.",
+"gap": 0.15
+},
+{
+"v": "X",
+"dur": 2.85,
+"gap": 0.1
+},
+{
+"v": "B",
+"text": "Perfect.",
+"gap": 0.45
+},
+{
+"v": "N",
+"text": "So now I'm rebuilding the entire website. By Monday.",
+"gap": 0.2
+},
+{
+"v": "N",
+"text": "Preston's orchestra played something sad.",
+"gap": 0.7
+},
+{
+"v": "D",
+"text": "That was it.",
+"gap": 0.3
+}
+],
+"tail": 1.5,
+"key": -2,
+"beat": 0.2,
+"hush": [
+[
+[
+0,
+"t0",
+-0.1
+],
+[
+0,
+"t1",
+0.1
+]
+],
+[
+[
+2,
+"t0",
+-0.1
+],
+[
+4,
+"t0",
+0
+]
+],
+[
+[
+4,
+"t1",
+-0.9
+],
+[
+6,
+"t0",
+0
+]
+],
+[
+[
+7,
+"t1",
+-0.05
+],
+[
+8,
+"t0",
+0
+]
+],
+[
+[
+9,
+"t1",
+0
+],
+[
+11,
+"t0",
+0
+]
+],
+[
+[
+12,
+"t0",
+-0.05
+],
+[
+20,
+"t0",
+0
+]
+],
+[
+[
+21,
+"t0",
+-0.1
+],
+[
+22,
+"t1",
+2
+]
+]
+],
+"sfx": [
+{
+"at": [
+0,
+"t0",
+0
+],
+"name": "march"
+},
+{
+"at": [
+1,
+"t0",
+0.2
+],
+"name": "step",
+"n": 5,
+"every": 0.24
+},
+{
+"at": [
+1,
+"t1",
+-0.35
+],
+"name": "stomp"
+},
+{
+"at": [
+2,
+"t1",
+-0.95
+],
+"name": "orch",
+"gain": 0.9
+},
+{
+"at": [
+3,
+"t0",
+-0.1
+],
+"name": "orch",
+"gain": 0.45
+},
+{
+"at": [
+4,
+"t1",
+-0.75
+],
+"name": "jazz"
+},
+{
+"at": [
+5,
+"t0",
+0.7
+],
+"name": "jazz",
+"gain": 0.6
+},
+{
+"at": [
+6,
+"t1",
+-0.5
+],
+"name": "pop"
+},
+{
+"at": [
+7,
+"t1",
+0.03
+],
+"name": "chime"
+},
+{
+"at": [
+8,
+"t0",
+0.5
+],
+"name": "type",
+"n": 18,
+"every": 0.07
+},
+{
+"at": [
+8,
+"t1",
+-0.25
+],
+"name": "squeak"
+},
+{
+"at": [
+9,
+"t1",
+0.0
+],
+"name": "servo",
+"gain": 0.5
+},
+{
+"at": [
+11,
+"t1",
+-0.9
+],
+"name": "step",
+"n": 4,
+"every": 0.24
+},
+{
+"at": [
+12,
+"t1",
+0.05
+],
+"name": "sting",
+"gain": 0.8
+},
+{
+"at": [
+13,
+"t0",
+-0.05
+],
+"name": "powerdown",
+"gain": 0.9
+},
+{
+"at": [
+14,
+"t0",
+0.45
+],
+"name": "squeak",
+"n": 3,
+"every": 0.16
+},
+{
+"at": [
+14,
+"t1",
+-0.2
+],
+"name": "knock",
+"n": 2,
+"every": 0.1
+},
+{
+"at": [
+15,
+"t0",
+0.4
+],
+"name": "stomp"
+},
+{
+"at": [
+16,
+"t1",
+-0.3
+],
+"name": "pop"
+},
+{
+"at": [
+17,
+"t1",
+-0.7
+],
+"name": "step",
+"n": 5,
+"every": 0.27
+},
+{
+"at": [
+18,
+"t0",
+1.5
+],
+"name": "triangle",
+"gain": 1.25
+},
+{
+"at": [
+20,
+"t0",
+0.1
+],
+"name": "type",
+"n": 22,
+"every": 0.08
+},
+{
+"at": [
+20,
+"t1",
+-0.5
+],
+"name": "stomp",
+"gain": 0.8
+},
+{
+"at": [
+21,
+"t0",
+-0.15
+],
+"name": "sad"
+}
+]
+}
