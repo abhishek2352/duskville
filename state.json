@@ -1,5 +1,11 @@
 {
- "queue": null,
+ "queue": {
+  "slug": "corporate-ladder",
+  "premise": "the corporate ladder is a real ladder; the CEO announces a flat organization and every ladder falls; my step stool makes me the highest paid; \"It folds.\"",
+  "caption": "6 years of hard work and all I got was a step stool 🪜\nWhich step are you on?\n\n#softwareengineer #corporatehumor #officelife #techhumor #workmemes",
+  "video_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/corporate-ladder/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/corporate-ladder/cover.jpg"
+ },
  "posted": [
   {
    "slug": "shadow-rule",
