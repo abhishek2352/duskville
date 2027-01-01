@@ -55,7 +55,7 @@ work-life balance is a real tightrope · golden handcuffs are real · technical 
 - `N` is always the narrator: fast, low, flat (Adam, already set). **Do not change it, the owner chose it.**
 - Cast voices: am_onyx (deep), am_liam (young), am_michael (calm), am_puck, am_echo, bm_george (old British), bm_lewis, af_bella, af_sarah (mom), af_heart, af_nicole (whisper), bf_emma. `pitch` .9-1.1, `robot: true` for machines. Speed 1.05-1.2.
 - Times are written `[line number, "t0"|"t1", offset seconds]`.
-- sfx names: whoosh knock step stomp pop bell ding chime servo boing sting riser powerdown squeak snore cash fanfare type. Use `n`, `every`, `gain`.
+- sfx names: whoosh knock step stomp pop bell ding chime servo boing sting riser powerdown squeak snore cash fanfare type triangle orch sad jazz march. Use `n`, `every`, `gain`.
 
 `scenes.js` is pasted inside the engine, so every engine helper is available. It must define `function build()` returning `[[startTime, (t,u,G)=>{...}], ...]` and `function thumbScene()`. t = seconds into the shot, u = 0..1 through it, G = global time. Keep custom props and characters at the top of the file. Skim `kit/engine_a.js` for what exists before building new props.
 - Characters: `person({skin,shirt,jacket,pants,shoe,hair,style:'short|long|spiky|cap|buns',cap,stripe,dress,s})`; ready ones `A.me` (purple hoodie, headphones, the hero in every episode), `A.kyle` (with `cap.visible=true` = EX-GOOGLE cap), `A.meg`, `A.dave`, `A.ceo`, `A.ma`, `folk[0..4][0]`. Methods: `.pose(x,z,rotY,y)` first, then `.idle(t)`, `.walk(phase,amount)`, `.sit()`, `.face('smile|grin|flat|dead|worry|wide|scream|talk|blink|shush')`, `.P` joints, `.in_` body. Helpers `arms(g,lx,lz,rx,rz,elbow)`, `look(g,y,x)`, `talk(G,'V')` is true while V speaks.
