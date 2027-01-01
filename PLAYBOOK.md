@@ -35,7 +35,9 @@ What makes lines funny:
 - Write 3 premises, then 3 versions of each punchline, keep the best. Read it as a stranger: if fewer than 4 lines make you smile, start over.
 - Do not reuse a premise, a payoff or a button from `state.json` → `posted`. Vary the ending: win, backfire, twist on the narrator, loop back to the first line.
 
-Good example to study: `episodes/job-security/` (script and scenes).
+**Keep it fresh.** Before writing, read the scripts of the last 4 episodes. Do not repeat their shape: change at least three of (a) which types are on the ladder, (b) the company named (Nvidia was used in job-security and corporate-ladder, so rest it for a while), (c) the turning event and its day (both used "Then on Monday"), (d) who wins, (e) the set, (f) the thumbnail wording. About every third reel should drop the ladder completely and follow one person through one absurd day instead.
+
+Good examples to study: `episodes/job-security/` and `episodes/corporate-ladder/` (script and scenes).
 
 Hard limits:
 - Foreign (American/European) names only. No Indian names or accents. English only.
