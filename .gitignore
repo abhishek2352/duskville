@@ -1,0 +1,5 @@
+kit/build/
+kit/models/
+kit/node_modules/
+__pycache__/
+.DS_Store
