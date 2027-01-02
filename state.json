@@ -1,5 +1,11 @@
 {
- "queue": null,
+ "queue": {
+  "slug": "gym-guy",
+  "premise": "nodded 'definitely' to a loud gym man he couldn't hear; he is now the best man and doesn't know his name; one chair, card says GYM GUY; earplugs; What?",
+  "caption": "I go every morning. 😭🏋️\nWhose name did you forget too long ago to ask now?\n\n#awkward #gymhumor #relatable #wedding #storytime",
+  "video_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/gym-guy/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/gym-guy/cover.jpg"
+ },
  "posted": [
   {
    "slug": "shadow-rule",
@@ -63,5 +69,11 @@
    "note": "old list style, owner did not like that style. Do not post."
   }
  ],
- "story_bank_used": []
+ "story_bank_used": [
+  "12 Nod (gym-guy)"
+ ],
+ "draft_notes": [
+  "Story 3 Same Direction, critic notes: he says 'I'm meeting my girlfriend's kid tonight. I hear he's difficult.' (not 'her son', it spoils the door). Cut the walk in silence. Last line, after dinner and one more really good goodbye: 'I'll walk you out.'",
+  "New idea 'You Too' (not soon, last-search also used a restaurant): waiter says enjoy your meal, I say you too, so he sits down. I end up serving the tables. I cook the last plate for him: 'Nine years. Never had it hot.' Button: 'Bit slow, though.'"
+ ]
 }

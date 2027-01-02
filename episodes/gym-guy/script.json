@@ -1,0 +1,552 @@
+{
+ "title": "I Said Yes To Something I Didn't Hear 😭 #shorts",
+ "caption": "I go every morning. 😭🏋️\nWhose name did you forget too long ago to ask now?\n\n#awkward #gymhumor #relatable #wedding #storytime",
+ "thumb": [
+  "I SAID YES.",
+  "TO WHAT?",
+  "#ffe600"
+ ],
+ "cast": {
+  "H": {
+   "voice": "am_adam",
+   "speed": 0.95,
+   "pitch": 1.31,
+   "trim": 0.1
+  },
+  "O": {
+   "voice": "bf_emma",
+   "speed": 0.88,
+   "pitch": 0.96,
+   "trim": 0.2
+  },
+  "G": {
+   "voice": "bm_lewis",
+   "speed": 0.85,
+   "pitch": 0.97,
+   "trim": 0.2
+  }
+ },
+ "key": 1,
+ "beat": 0.18,
+ "lines": [
+  {
+   "v": "N",
+   "text": "I said yes to something I didn't hear.",
+   "gap": 0.2
+  },
+  {
+   "v": "N",
+   "text": "This man at my gym was telling me something.",
+   "gap": 0.45
+  },
+  {
+   "v": "H",
+   "text": "What?",
+   "gap": 0.1
+  },
+  {
+   "v": "X",
+   "text": "",
+   "dur": 0.75
+  },
+  {
+   "v": "H",
+   "text": "What?",
+   "gap": 0.1
+  },
+  {
+   "v": "X",
+   "text": "",
+   "dur": 0.7
+  },
+  {
+   "v": "N",
+   "text": "You only get two whats. So I nodded.",
+   "gap": 0.35
+  },
+  {
+   "v": "H",
+   "text": "Definitely.",
+   "speed": 0.88,
+   "gap": 0.8
+  },
+  {
+   "v": "N",
+   "text": "The next day, he said something longer. So I nodded longer.",
+   "gap": 0.3
+  },
+  {
+   "v": "N",
+   "text": "He started to cry.",
+   "gap": 0.4
+  },
+  {
+   "v": "N",
+   "text": "On Friday, a suit came to my house. In my size.",
+   "gap": 0.45
+  },
+  {
+   "v": "N",
+   "text": "So now I'm at a wedding.",
+   "gap": 0.25
+  },
+  {
+   "v": "N",
+   "text": "I'm the best man.",
+   "gap": 0.45
+  },
+  {
+   "v": "N",
+   "text": "And I don't know his name.",
+   "gap": 0.35
+  },
+  {
+   "v": "N",
+   "text": "He had a name tag. It said, groom.",
+   "gap": 0.55
+  },
+  {
+   "v": "N",
+   "text": "I asked him how he spells it. I didn't hear that either.",
+   "gap": 0.45
+  },
+  {
+   "v": "N",
+   "text": "So I asked the bride's grandmother.",
+   "gap": 0.2
+  },
+  {
+   "v": "H",
+   "text": "So, what do you call him?",
+   "gap": 0.4
+  },
+  {
+   "v": "O",
+   "text": "Every Sunday.",
+   "gap": 1.25
+  },
+  {
+   "v": "N",
+   "text": "I looked at the guests. Her side had ninety people.",
+   "gap": 0.35
+  },
+  {
+   "v": "N",
+   "text": "His side had one chair.",
+   "gap": 0.3
+  },
+  {
+   "v": "X",
+   "text": "",
+   "dur": 2.45,
+   "gap": 0.35
+  },
+  {
+   "v": "O",
+   "text": "Speech!",
+   "gap": 0.45
+  },
+  {
+   "v": "H",
+   "text": "I don't know his name.",
+   "gap": 0.65
+  },
+  {
+   "v": "H",
+   "text": "I've never heard a word he's said.",
+   "gap": 0.85
+  },
+  {
+   "v": "H",
+   "text": "I go every morning.",
+   "speed": 0.92,
+   "gap": 0.8
+  },
+  {
+   "v": "H",
+   "text": "So, whatever you've been asking me.",
+   "gap": 0.45
+  },
+  {
+   "v": "H",
+   "text": "Definitely.",
+   "speed": 0.88,
+   "gap": 0.6
+  },
+  {
+   "v": "N",
+   "text": "He looked at me for a long time.",
+   "gap": 0.1
+  },
+  {
+   "v": "X",
+   "text": "",
+   "dur": 2.5
+  },
+  {
+   "v": "G",
+   "text": "What?",
+   "gap": 0.3
+  }
+ ],
+ "tail": 1.45,
+ "soft": [
+  [
+   [
+    20,
+    "t1",
+    0.1
+   ],
+   [
+    21,
+    "t1",
+    0.1
+   ]
+  ],
+  [
+   [
+    25,
+    "t0",
+    -0.1
+   ],
+   [
+    29,
+    "t0",
+    1.5
+   ]
+  ]
+ ],
+ "hush": [
+  [
+   [
+    2,
+    "t0",
+    -0.1
+   ],
+   [
+    6,
+    "t0",
+    0
+   ]
+  ],
+  [
+   [
+    7,
+    "t0",
+    -0.1
+   ],
+   [
+    8,
+    "t0",
+    0
+   ]
+  ],
+  [
+   [
+    18,
+    "t0",
+    -0.1
+   ],
+   [
+    19,
+    "t0",
+    0
+   ]
+  ],
+  [
+   [
+    22,
+    "t0",
+    -0.3
+   ],
+   [
+    25,
+    "t0",
+    -0.1
+   ]
+  ],
+  [
+   [
+    29,
+    "t0",
+    1.5
+   ],
+   [
+    30,
+    "t1",
+    1.5
+   ]
+  ]
+ ],
+ "sfx": [
+  {
+   "at": [
+    1,
+    "t1",
+    0.1
+   ],
+   "name": "creak",
+   "gain": 0.5
+  },
+  {
+   "at": [
+    1,
+    "t1",
+    0.2
+   ],
+   "name": "stomp",
+   "gain": 1.8
+  },
+  {
+   "at": [
+    1,
+    "t1",
+    0.22
+   ],
+   "name": "bell",
+   "gain": 1.2
+  },
+  {
+   "at": [
+    1,
+    "t1",
+    0.38
+   ],
+   "name": "knock",
+   "n": 2,
+   "every": 0.12
+  },
+  {
+   "at": [
+    3,
+    "t0",
+    0.24
+   ],
+   "name": "stomp",
+   "gain": 1.8
+  },
+  {
+   "at": [
+    3,
+    "t0",
+    0.26
+   ],
+   "name": "knock",
+   "n": 6,
+   "every": 0.07,
+   "gain": 1.4
+  },
+  {
+   "at": [
+    3,
+    "t0",
+    0.3
+   ],
+   "name": "ding",
+   "n": 3,
+   "every": 0.11
+  },
+  {
+   "at": [
+    5,
+    "t0",
+    0.05
+   ],
+   "name": "squeak"
+  },
+  {
+   "at": [
+    5,
+    "t0",
+    0.15
+   ],
+   "name": "stomp",
+   "gain": 2
+  },
+  {
+   "at": [
+    5,
+    "t0",
+    0.5
+   ],
+   "name": "splat",
+   "gain": 1.3
+  },
+  {
+   "at": [
+    7,
+    "t1",
+    0.3
+   ],
+   "name": "chime"
+  },
+  {
+   "at": [
+    7,
+    "t1",
+    0.35
+   ],
+   "name": "boing",
+   "n": 2,
+   "every": 0.34
+  },
+  {
+   "at": [
+    9,
+    "t0",
+    0.05
+   ],
+   "name": "squeak"
+  },
+  {
+   "at": [
+    10,
+    "t0",
+    0.15
+   ],
+   "name": "knock",
+   "n": 2,
+   "every": 0.16
+  },
+  {
+   "at": [
+    10,
+    "t0",
+    0.35
+   ],
+   "name": "creak"
+  },
+  {
+   "at": [
+    10,
+    "t1",
+    0.1
+   ],
+   "name": "ding"
+  },
+  {
+   "at": [
+    12,
+    "t0",
+    0.1
+   ],
+   "name": "bell"
+  },
+  {
+   "at": [
+    14,
+    "t1",
+    0.08
+   ],
+   "name": "ding"
+  },
+  {
+   "at": [
+    15,
+    "t0",
+    0.1
+   ],
+   "name": "march",
+   "gain": 1.1
+  },
+  {
+   "at": [
+    16,
+    "t0",
+    0.1
+   ],
+   "name": "step",
+   "n": 5,
+   "every": 0.2
+  },
+  {
+   "at": [
+    18,
+    "t1",
+    0.25
+   ],
+   "name": "crickets"
+  },
+  {
+   "at": [
+    20,
+    "t0",
+    0
+   ],
+   "name": "whoosh",
+   "gain": 1.5
+  },
+  {
+   "at": [
+    21,
+    "t0",
+    0.05
+   ],
+   "name": "heart"
+  },
+  {
+   "at": [
+    22,
+    "t0",
+    -0.38
+   ],
+   "name": "triangle",
+   "n": 3,
+   "every": 0.16
+  },
+  {
+   "at": [
+    23,
+    "t1",
+    0.06
+   ],
+   "name": "whoosh",
+   "gain": 5
+  },
+  {
+   "at": [
+    24,
+    "t1",
+    0.06
+   ],
+   "name": "whoosh",
+   "gain": 6
+  },
+  {
+   "at": [
+    24,
+    "t1",
+    0.5
+   ],
+   "name": "splat",
+   "gain": 1.5
+  },
+  {
+   "at": [
+    29,
+    "t0",
+    1.95
+   ],
+   "name": "squeak",
+   "gain": 0.8
+  },
+  {
+   "at": [
+    29,
+    "t0",
+    2.1
+   ],
+   "name": "pop",
+   "gain": 2.4
+  },
+  {
+   "at": [
+    30,
+    "t1",
+    0.4
+   ],
+   "name": "boing",
+   "gain": 0.8
+  }
+ ]
+}
