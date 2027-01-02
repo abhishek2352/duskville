@@ -20,6 +20,7 @@ def voice():
         if r!=1:a=resample(a,int(len(a)/r))
         if c.get('robot'):
             a=sosfilt(butter(2,[260,5200],'band',fs=SR,output='sos'),a);t_=np.arange(int(.16*SR))/SR;a=np.concatenate([(np.sin(2*np.pi*1245*t_)+.5*np.sin(2*np.pi*1661*t_)*(t_>.06))*np.exp(-t_*22)*.16,a*1.1])
+        if c.get('phone'):a=sosfilt(butter(2,[380,3300],'band',fs=SR,output='sos'),a);a=np.tanh(a*3)/2
         z=np.where(np.abs(a)>.012)[0];a=a[max(0,z[0]-120):z[-1]+600];return a/np.sqrt(np.mean(a[np.abs(a)>.02]**2))*.13*c.get('gain',1)
     T=.1;o=[];L=[]
     for l in SC['lines']:
