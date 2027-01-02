@@ -73,6 +73,41 @@ When the bank runs low, add new ones in the same spirit. Start from things peopl
 
 Good examples to study: `episodes/love-you-bye/` (funny, then moving, then funny), `episodes/last-touched/` (suspense), `episodes/last-search/` (a joke in every shot). Do not copy job-security or corporate-ladder; that is the old style. You can reuse their sets, props and camera numbers: the restaurant is in last-search, the corner office, desk, photo frame and bike in love-you-bye, the old computer, bed and family photos in last-touched.
 
+## 3b. Heart reels (the second kind we make)
+On 2 January the owner sent a reel with 1.5 million likes and said LEARN. It was a love story with a mystery, not a comedy. Our own best performer is also our one suspense story. So **alternate: one comedy reel, then one heart reel.** Check `state.json` → `posted` (`kind`) to see which is next. Study `episodes/wrong-number/`: it is the model.
+
+What made that reel work, and how we use it (never its story, characters, titles or lines):
+1. **First sentence: an impossible rule about someone he loves, said plainly.** "Every night at seven, my wife calls me from eight years ago." Seven to fourteen words. It must raise a question by itself.
+2. **A clock.** A time, a last day, a number of calls left. We feel it running out from the start.
+3. **First third: cute and really funny.** The two people tease each other in tiny lines. We laugh, so we care. No sad music yet.
+4. **The rule costs something.** He cannot tell her, cannot touch it, cannot stay.
+5. **A montage of 3-4 very specific small things** (the terrible flat, the dog in the rain), not "good times".
+6. **The goodbye.** Shortest lines in the script. Silence. Tears on a close-up.
+7. **The twist turns everything you just saw around,** and it is fair: 2-4 clues were in plain sight from the first shot (a hat on the wall, two mugs, a second coat). Never explain them. People watch again to find them, and argue in the comments.
+8. **Last line opens a new question and hurts a little.** "Why is he crying?" Then a silent close-up. No moral, no "follow for part 2" in the voice.
+Length 60-85 seconds, 200-260 words. Music: gentle while it is cute, `soft` for the feeling, `tense` for the last turn, silence on the two hardest lines.
+
+How it looks:
+- Use the expressive characters: `person({eye:'#7a3e1e',lash:1,brow:'#2a1a22',style:'bob'|'bobbun'|'mop',clip:0xff4d6a,...})`. Extra faces: `sad cry crytalk shutcry sadsmile laugh sleep tired`. Only for people with `eye`. Use warm hair colours, not near-black.
+- Two worlds with different light: a warm lamp-lit room at night, a pink spring street at golden hour. Helpers: `petals(x,z,GT)`, `fireflies(x,z,GT)`, `blossom(scale)`. Put a warm `pt()` light in front of faces.
+- More close-ups than in comedy: eyes in the upper half, slow push-in, hold 1.5-2.5 s on a tear.
+- One object carries the story (the duck hat). Show it in the first shot and give it the best moment.
+- A voice on a phone uses `"phone": true` in the cast.
+- Caption: the first sentence again, one line of mystery, "watch the <object>", and one question people will argue about.
+
+Loss may be gently felt or hinted at. Nobody dies on screen, no hospitals, no illness, no violence, nobody hurts themselves, no children in danger, and it always stays tender. Adults in love: a kiss is fine, nothing more.
+
+Heart story seeds (ours; improve them, find the twist yourself if you have a better one):
+1. **Sorry, We're Closed.** In this town, on your 18th birthday you hear the first words your great love will ever say to you. Mine were "Sorry, we're closed." So for nine years I have been arriving at shops at one minute past closing. Funny ladder of shopkeepers. The twist: the girl who runs the tiny library has been told "Oh good, you're open" and has never once dared to close on time.
+2. **Floor Seven.** Our building has six floors. At 7:07 every evening the lift stops at seven, for one minute. My neighbours go in with soup, a scarf, a school report. They come out smiling. I have nobody to visit up there, so why does the lift open for me? Clue: nobody in the building has ever answered me.
+3. **Two Lunches.** My mom packed two lunches every day. I'm an only child. She said, "You'll know who it's for." I gave it away every single day for twelve years, to whoever looked hungry. At my wedding she hands me a paper bag. Clue: the same drawing on every bag.
+4. **The Empty Seat.** My grandpa has kept the seat next to him free on the number 9 bus for forty years. People argue, he lifts his hat. Today he let someone sit down. Twist: who the driver is.
+5. **Photos.** Every photo I take of my girlfriend comes out without her in it. I have 400 pictures of benches. Cute fights about it. Then I find her phone. Hundreds of pictures of the same benches, and none of me.
+6. **The Man in the Drawing.** My daughter puts the same man in every family picture. We do not know any man with a green umbrella. Then it rains.
+7. **One Word Left.** In this town you are born with a number of words for each person. I used nearly all of mine on my dad as a loud teenager. We have eleven left. Funny silent breakfasts. What he spends his last one on. Clue: his counter was never visible because he keeps his hand over it.
+8. **Snooze.** My husband's alarm is the same recording of me saying "five more minutes". I have asked him to change it. He just smiles. Clue: there is only one cup.
+Comedy reels keep following section 3.
+
 ## 4. Files for an episode: `episodes/<slug>/script.json` and `scenes.js`
 `script.json`: `title`, `caption` (1-2 funny lines, one easy question, blank line, 4-5 hashtags), `thumb` [line 1, line 2, colour], `cast`, `lines` [{v, text, gap, optional say (spoken spelling), speed}], `tail`, `hush` (music stops between two points), `tense` (low hum and ticking clock, for suspense), `soft` (slow piano, for the feeling), all three are lists of [from, to] points, `sfx`, optional `key` (-3..3) and `beat` (.17-.21) so the music differs each time, `accent` (speakers whose captions are cyan).
 - `N` is always the narrator: fast, low, flat (Adam, already set). **Do not change it, the owner chose it.**
@@ -99,7 +134,7 @@ python3 kit/make.py publish <slug>  # uploads to the throwaway `media` branch, p
 ```
 
 ## 6. Checks before publishing. Fix anything that fails
-- Voice: every line heard correctly (fix odd words with `say`), 42-58 s long, 3.3-4.5 words per second including pauses.
+- Voice: every line heard correctly (fix odd words with `say`), 42-58 s for comedy or 60-85 s for heart reels, 3.3-4.5 words per second including pauses.
 - LOOK at sheet.jpg: no cropped heads, nobody inside furniture, mouths visible, text readable, hero recognisable, hook visible in shot 1.
 - LOOK at cover.jpg: 2-5 words, readable when tiny, one clear funny picture.
 - LOOK at check.jpg after rendering. `render` prints the length check.

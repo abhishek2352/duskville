@@ -140,9 +140,10 @@ def render():
     print(f"rendered in {time.time()-s:.0f}s  length {float(d['duration']):.1f}s (want {want})  size {int(d['size'])/1e6:.1f} MB ->",f'{B}/reel.mp4')
     if abs(float(d['duration'])-want)>.3:sys.exit('LENGTH MISMATCH')
 def publish():
+    BR=os.environ.get('MEDIA_BRANCH','media')
     """Puts the reel on the throwaway 'media' branch (force-pushed, holds only this reel, so the repo stays small) and prints the URLs Instagram will fetch."""
     url=subprocess.check_output('git remote get-url origin',shell=True,cwd=ROOT,text=True).strip();d=f'{B}/media';shutil.rmtree(d,ignore_errors=True);os.makedirs(d);shutil.copy(f'{B}/reel.mp4',d);shutil.copy(f'{B}/cover.jpg',d)
-    run(f'cd {d} && mkdir {slug} && mv reel.mp4 cover.jpg {slug}/ && git init -q -b media && git add -A && git -c user.name=duskville -c user.email=noreply@github.com commit -qm {slug} && git push -q -f {url} media');
-    for f in('reel.mp4','cover.jpg'):print(f'https://raw.githubusercontent.com/abhishek2352/duskville/media/{slug}/{f}')
+    run(f'cd {d} && mkdir {slug} && mv reel.mp4 cover.jpg {slug}/ && git init -q -b {BR} && git add -A && git -c user.name=duskville -c user.email=noreply@github.com commit -qm {slug} && git push -q -f {url} {BR}');
+    for f in('reel.mp4','cover.jpg'):print(f'https://raw.githubusercontent.com/abhishek2352/duskville/{BR}/{slug}/{f}')
 if cmd=='stills':stills([float(x) for x in sys.argv[3:]])
 else:dict(voice=voice,thumb=thumb,render=render,worker=worker,audio=audio,publish=publish)[cmd]()

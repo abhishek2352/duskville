@@ -4,37 +4,43 @@
   "premise": "says goodbye to a stranger, then both walk the same way; 'this is me' at a random house, soup with the Hendersons; he is mom's new boyfriend with a dinosaur for 'the shy son'; I'm 27; Well. This is me.",
   "caption": "They moved over. 😭🍲\nHow many times have you said goodbye to the same person?\n\n#awkward #relatable #introvert #storytime #funny",
   "video_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/reel.mp4",
-  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/cover.jpg"
+  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/cover.jpg",
+  "kind": "comedy"
  },
  "posted": [
   {
    "slug": "shadow-rule",
    "premise": "your shadow walks home without you (horror)",
-   "permalink": "https://www.instagram.com/reel/DhoH766Kh8K/"
+   "permalink": "https://www.instagram.com/reel/DhoH766Kh8K/",
+   "kind": "comedy"
   },
   {
    "slug": "notice-period",
    "premise": "notice period",
-   "permalink": "https://www.instagram.com/reel/DhpSwrkBnjT/"
+   "permalink": "https://www.instagram.com/reel/DhpSwrkBnjT/",
+   "kind": "comedy"
   },
   {
    "slug": "the-laptop",
    "premise": "your laptop tells everyone what you're really doing; nobody knows what the company does; air fryers; mom",
    "permalink": "https://www.instagram.com/reel/DhpbF2eBtlL/",
-   "at": "2027-01-01T08:56:49Z"
+   "at": "2027-01-01T08:56:49Z",
+   "kind": "comedy"
   },
   {
    "slug": "job-security",
    "premise": "job security is a real guard; Gary sleeps; he's the only one who knows the password",
    "permalink": "https://www.instagram.com/reel/DhpyK5SxfM_/",
-   "at": "2027-01-01T12:18:54Z"
+   "at": "2027-01-01T12:18:54Z",
+   "kind": "comedy"
   },
   {
    "slug": "corporate-ladder",
    "premise": "the corporate ladder is a real ladder; the CEO announces a flat organization and every ladder falls; my step stool makes me the highest paid; \"It folds.\"",
    "media_id": "18122175512611104",
    "at": "2027-01-01T15:07:02Z",
-   "permalink": "https://www.instagram.com/reel/DhqFWd7BTCA/"
+   "permalink": "https://www.instagram.com/reel/DhqFWd7BTCA/",
+   "kind": "comedy"
   },
   {
    "slug": "last-touched",
@@ -42,33 +48,38 @@
    "media_id": "17923472733495496",
    "at": "2027-01-01T15:45Z",
    "owner_feedback": "liked it, 30% funny",
-   "permalink": "https://www.instagram.com/reel/DhqJ9T7Bjwj/"
+   "permalink": "https://www.instagram.com/reel/DhqJ9T7Bjwj/",
+   "kind": "comedy"
   },
   {
    "slug": "last-search",
    "premise": "your last Google search floats over your head; jeans in dishwasher; date; waiter is the ex; In shoes",
    "media_id": "17919443418574371",
    "at": "2027-01-02T12:20Z",
-   "permalink": "https://www.instagram.com/reel/DhsW5XSORTz/"
+   "permalink": "https://www.instagram.com/reel/DhsW5XSORTz/",
+   "kind": "comedy"
   },
   {
    "slug": "love-you-bye",
    "premise": "said love you bye to the boss; he becomes his dad; sandwich; ID badge in a frame; Who was that?",
    "media_id": "18118550720637265",
    "permalink": "https://www.instagram.com/reel/DhsnKF-hAXs/",
-   "at": "2027-01-02T14:40Z"
+   "at": "2027-01-02T14:40Z",
+   "kind": "comedy"
   },
   {
    "slug": "gym-guy",
    "premise": "nodded 'definitely' to a loud gym man he couldn't hear; he is now the best man and doesn't know his name; one chair, card says GYM GUY; earplugs; What?",
    "media_id": "17950832793387446",
    "permalink": "https://www.instagram.com/reel/Dhs06hFhF4c/",
-   "at": "2027-01-02T16:40Z"
+   "at": "2027-01-02T16:40Z",
+   "kind": "comedy"
   }
  ],
  "learned": [
   "Owner: list-of-one-liners reels (job-security, corporate-ladder) felt like AI slop, 0% funny. One story with suspense (last-touched) was liked, 30% funny. More laughs per shot wanted.",
-  "Owner (Jan 2): work hard, hilarious with emotions, not AI slop. Automatic posting every 2 hours approved, no need to ask each time."
+  "Owner (Jan 2): work hard, hilarious with emotions, not AI slop. Automatic posting every 2 hours approved, no need to ask each time.",
+  "Owner (Jan 2 night): learn from the 1.5M-like love story with a twist. Alternate comedy and heart reels (PLAYBOOK 3b)."
  ],
  "held": [
   {
