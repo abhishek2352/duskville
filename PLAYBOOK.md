@@ -74,7 +74,7 @@ When the bank runs low, add new ones in the same spirit. Start from things peopl
 Good examples to study: `episodes/love-you-bye/` (funny, then moving, then funny), `episodes/last-touched/` (suspense), `episodes/last-search/` (a joke in every shot). Do not copy job-security or corporate-ladder; that is the old style. You can reuse their sets, props and camera numbers: the restaurant is in last-search, the corner office, desk, photo frame and bike in love-you-bye, the old computer, bed and family photos in last-touched.
 
 ## 3b. Heart reels (the second kind we make)
-On 2 January the owner sent a reel with 1.5 million likes and said LEARN. It was a love story with a mystery, not a comedy. Our own best performer is also our one suspense story. So **alternate: one comedy reel, then one heart reel.** Check `state.json` → `posted` (`kind`) to see which is next. Study `episodes/wrong-number/`: it is the model.
+On 2 January the owner sent a reel with 1.5 million likes and said LEARN. It was a love story with a mystery, not a comedy. Our own best performer is also our one suspense story. Rotate the three kinds (see the end of 3c). Write `kind` (comedy, heart, tiny) on every reel in `state.json`, and look there to see which is next. Study `episodes/wrong-number/`: it is the model.
 
 What made that reel work, and how we use it (never its story, characters, titles or lines):
 1. **First sentence: an impossible rule about someone he loves, said plainly.** "Every night at seven, my wife calls me from eight years ago." Seven to fourteen words. It must raise a question by itself.
@@ -107,6 +107,33 @@ Heart story seeds (ours; improve them, find the twist yourself if you have a bet
 7. **One Word Left.** In this town you are born with a number of words for each person. I used nearly all of mine on my dad as a loud teenager. We have eleven left. Funny silent breakfasts. What he spends his last one on. Clue: his counter was never visible because he keeps his hand over it.
 8. **Snooze.** My husband's alarm is the same recording of me saying "five more minutes". I have asked him to change it. He just smiles. Clue: there is only one cup.
 Comedy reels keep following section 3.
+
+### 3c. Tiny hearts (the third kind): everyday objects with huge feelings
+On 3 January the owner sent a second reel: two things from a kitchen, in love, separated. 563,000 likes in under six hours, 40 seconds long. Comments were half "I'm crying" and half "I can never eat this again". That mix is the goal. Never use popcorn or corn, and never its plot.
+
+Why it works: everybody has touched this object today, nobody thought it had feelings, and the danger is real for them and silly for us. You understand it with the sound off and in any language.
+
+Rules:
+1. 35-48 seconds. 60-110 words in total. Almost no narrator: the two objects talk, in lines of 1-6 words. One narrator line at the start at most.
+2. Second 0-2: both of them, holding hands, already in trouble, close to the camera.
+3. **The danger is an ordinary household event** (laundry day, the toaster, moving house, a new phone). Play it completely seriously. Never wink at the camera. That is the joke.
+4. One promise ("Don't let go."), broken by the event, and kept at the end in a way nobody expects.
+5. He tries three times to get back. Each try is funnier and braver. A crowd of other lost objects can help: they are the comic relief.
+6. The reunion costs him something you can see (a hole, a chip, a wrong colour), and she loves it.
+7. Last shot: pull back to the human, who notices nothing. One dry human line, or silence.
+Same hard limits as above. Nobody gets eaten or destroyed on screen.
+
+Characters: `const a=thing({shape:'sock'|'mug'|'kernel'|'round'|'box',c:0xff8a3c,c2:0xffffff,eye:'#3a6a8a',lash:1,bow:0xff4d8a,s:1})`, then `.pose(x,z,ry,y) .face('cry') .reach(l,r) .hop(t) .wobble(t) .blink()`; about 1.7 tall, hidden every frame like a prop. Add details to `.in_` (a zip, a label, crumbs). Build the room gigantic around them: a table leg as thick as a house, a hand coming down from above. Voices: two warm voices, pitched up a little (1.12-1.25), never squeaky.
+
+Seeds (ours; improve them):
+1. **Laundry Day.** Two orange socks hold hands in the washing machine. One is lost behind it, in the city of single socks. Her human pairs her with a very rude grey sports sock. Ending: two happy odd feet, because this morning the human could not find the grey one. The grey one waves goodbye.
+2. **The Good Mug.** The chipped mug at the back of the cupboard has loved the fancy guest cup for nine years. She only comes out for guests. Then one morning the human is sad, and reaches past her.
+3. **Left and Right.** Two earbuds in one case. One falls on the train. He can still hear her song, getting quieter.
+4. **Last Slice.** Nobody ever picks the end piece of the bread. He has seen four hundred friends leave. Then the kid who only likes crusts.
+5. **Low Battery.** An old phone teaches the new phone everything about the human, in the last 3%. "She says she's fine at 2 a.m. Play the dog video."
+6. **The Umbrella.** Forgotten on the same train for the sixth time. He keeps defending his human to the other lost things. Then footsteps.
+
+**Rotation: comedy, heart, tiny hearts, and again.** If one kind clearly does better after 24 hours, make it twice as often and write that into `state.json` → `learned`.
 
 ## 4. Files for an episode: `episodes/<slug>/script.json` and `scenes.js`
 `script.json`: `title`, `caption` (1-2 funny lines, one easy question, blank line, 4-5 hashtags), `thumb` [line 1, line 2, colour], `cast`, `lines` [{v, text, gap, optional say (spoken spelling), speed}], `tail`, `hush` (music stops between two points), `tense` (low hum and ticking clock, for suspense), `soft` (slow piano, for the feeling), all three are lists of [from, to] points, `sfx`, optional `key` (-3..3) and `beat` (.17-.21) so the music differs each time, `accent` (speakers whose captions are cyan).

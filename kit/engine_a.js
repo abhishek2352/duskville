@@ -64,6 +64,25 @@ const bft={};function bigface(e,o){const k=e+o.eye+(o.lash?1:0)+(o.old?1:0);if(b
  else if(e=='flat'||e=='tired'){g.moveTo(114,202);g.lineTo(142,202);g.stroke()}
  else{g.arc(128,188,17,.35,2.8);g.stroke()}
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return bft[k]=t}
+// An everyday object as a character: thing({shape:'kernel'|'sock'|'mug'|'box'|'round', c:0xffc933, eye:'#5a2e14', lash, bow:0xff6fa5, s:1, w,h,d}).
+// Returns a group: .pose(x,z,ry,y) .face(e) .hop(t) .wobble(t) .reach(l,r) ; feet at y=0, about 1.5 tall at s:1. Add own parts to .in_
+function thing(o){const g=new T.Group(),in_=new T.Group();g.add(in_);const m=M(o.c),dk=M(o.c2??o.c),w=o.w??1.3,h=o.h??1.25,d=o.d??.9,y0=.28;
+ let fz=d/2+.012,fy=y0+h*.52;
+ if(o.shape=='kernel'){box(in_,w,h*.66,d,m,0,y0+h*.62,0,.3);box(in_,w*.78,h*.5,d*.86,m,0,y0+h*.26,0,.24);box(in_,w*.42,.2,d*.5,M(0xfff3cf),0,y0+.02,0,.09);fy=y0+h*.58}
+ else if(o.shape=='round'){const q=new T.Mesh(new T.SphereGeometry(.5,28,20),m);q.scale.set(w,h,d);q.position.y=y0+h/2;q.castShadow=q.receiveShadow=true;in_.add(q);fz=d/2+.05}
+ else if(o.shape=='mug'){box(in_,w,h,d,m,0,y0+h/2,0,.2);box(in_,w*.8,.05,d*.74,M(0x4a2a18),0,y0+h,0,.02);for(const q of[[.14,.78,.7],[.14,.3,.7]])box(in_,.34,q[0],.2,dk,w/2+.13,y0+h*q[1],0,.06);box(in_,.14,h*.6,.2,dk,w/2+.28,y0+h*.54,0,.06)}
+ else if(o.shape=='sock'){box(in_,w*.8,h*1.1,d*.8,m,0,y0+h*.6,0,.2);box(in_,w*.8,.42,d*1.35,m,0,y0+.18,.24,.18);box(in_,w*.86,.24,d*.86,dk,0,y0+h*1.1,0,.09);fz=d*.4+.012;fy=y0+h*.72}
+ else box(in_,w,h,d,m,0,y0+h/2,0,o.r??.18);
+ const lm=M(o.limb??o.c),leg=x=>{const p=new T.Group();p.position.set(x,.3,0);box(p,.13,.3,.13,lm,0,-.1,0,.05);box(p,.24,.12,.32,lm,0,-.24,.07,.05);g.add(p);return p},arm=x=>{const p=new T.Group();p.position.set(x*(w/2-.02),y0+h*.42,d*.2);box(p,.13,.42,.13,lm,0,-.18,0,.06);box(p,.19,.18,.19,lm,0,-.42,0,.08);in_.add(p);return p};
+ const L=leg(-.24),R=leg(.24),A=arm(-1),B=arm(1);
+ if(o.bow){const b=M(o.bow),by=y0+h*(o.shape=='sock'?1.2:1.02);for(const q of[-1,1]){const k=box(in_,.3,.24,.14,b,q*.2+w*.22,by,d*.2,.07);k.rotation.z=q*.3}box(in_,.13,.15,.18,b,w*.22,by,d*.2,.05)}
+ const fo={eye:o.eye??'#5a2e14',lash:o.lash,brow:o.brow??'#3a2418'},fs=o.fs??Math.min(w,h)*.9,fm=new T.MeshBasicMaterial({map:bigface('smile',fo),transparent:true});const f=new T.Mesh(new T.PlaneGeometry(fs,fs),fm);f.position.set(0,fy,fz);in_.add(f);
+ g.in_=in_;g.P={l:L,r:R,al:A,ar:B};g.base=o.s??1;g.face=e=>{g.ex=e;fm.map=bigface(e,fo);return g};g.blink=()=>{if(['smile','flat','worry','talk'].includes(g.ex))fm.map=bigface('blink',fo)};
+ g.pose=(x,z,ry=0,y=0)=>{g.visible=true;g.position.set(x,y,z);g.rotation.set(0,ry,0);g.scale.setScalar(g.base);in_.position.set(0,0,0);in_.rotation.set(0,0,0);in_.scale.set(1,1,1);for(const k in g.P)g.P[k].rotation.set(0,0,0);A.rotation.z=-.35;B.rotation.z=.35;return g};
+ g.reach=(l,r)=>{if(l!=null){A.rotation.z=-l}if(r!=null){B.rotation.z=r}return g};
+ g.hop=(t,a=.22)=>{const q=Math.abs(Math.sin(t*7));in_.position.y=q*a;in_.scale.y=.92+q*.12;in_.scale.x=1.05-q*.07;L.rotation.x=Math.sin(t*7)*.5;R.rotation.x=-L.rotation.x;return g};
+ g.wobble=t=>{in_.rotation.z=Math.sin(t*2.2)*.035;in_.scale.y=1+Math.sin(t*3)*.015;return g};
+ return prop(g)}
 function mk(o){const g=new T.Group(),in_=new T.Group();g.add(in_);const d=o.dark,m=c=>d?BK:M(c);const P={};
  const leg=(x,n)=>{const p=new T.Group();p.position.set(x,.86,0);box(p,.37,.42,.4,m(o.pants),0,-.17,0,.08);const q=new T.Group();q.position.set(0,-.36,0);p.add(q);box(q,.35,.34,.37,m(o.pants),0,-.12,0,.07);box(q,.4,.22,.56,m(o.shoe??0xf4f1ea),0,-.38,.07,.08);box(q,.41,.07,.58,m(d?0:0x2a2430),0,-.47,.07,.02);P[n]=q;in_.add(p);return p};
  P.l=leg(-.23,'kl');P.r=leg(.23,'kr');
