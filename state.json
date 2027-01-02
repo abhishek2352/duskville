@@ -1,5 +1,11 @@
 {
- "queue": null,
+ "queue": {
+  "slug": "same-way",
+  "premise": "says goodbye to a stranger, then both walk the same way; 'this is me' at a random house, soup with the Hendersons; he is mom's new boyfriend with a dinosaur for 'the shy son'; I'm 27; Well. This is me.",
+  "caption": "They moved over. 😭🍲\nHow many times have you said goodbye to the same person?\n\n#awkward #relatable #introvert #storytime #funny",
+  "video_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/cover.jpg"
+ },
  "posted": [
   {
    "slug": "shadow-rule",
@@ -71,10 +77,12 @@
   }
  ],
  "story_bank_used": [
-  "12 Nod (gym-guy)"
+  "12 Nod (gym-guy)",
+  "3 Same Direction (same-way)"
  ],
  "draft_notes": [
-  "Story 3 Same Direction, critic notes: he says 'I'm meeting my girlfriend's kid tonight. I hear he's difficult.' (not 'her son', it spoils the door). Cut the walk in silence. Last line, after dinner and one more really good goodbye: 'I'll walk you out.'",
-  "New idea 'You Too' (not soon, last-search also used a restaurant): waiter says enjoy your meal, I say you too, so he sits down. I end up serving the tables. I cook the last plate for him: 'Nine years. Never had it hot.' Button: 'Bit slow, though.'"
+  "New idea 'You Too' (not soon, last-search also used a restaurant): waiter says enjoy your meal, I say you too, so he sits down. I end up serving the tables. I cook the last plate for him: 'Nine years. Never had it hot.' Button: 'Bit slow, though.'",
+  "Story 2 Project Falcon, critic 7/7.5/4.5: first half works ('He had a folder.' 'By Friday, there were jackets.' 'We're on track.' 'What does Falcon do?' 'Lunch.'). Goes soft after 'four hundred people eat together' (sounds like LinkedIn) and the oldest man standing up feels planted: show him early. Button: I book Project Eagle to be alone again, the folder man opens the door: 'Sorry I'm late.'",
+  "Story 7 Wi-Fi, critic 6.5/6.5/6: best bit is 'My wife used to sing that song.' 'Was she good?' 'Terrible.' Middle (six weeks of names) drags; cut 'falling in love with a router'."
  ]
 }
