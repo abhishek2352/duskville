@@ -1,5 +1,11 @@
 {
- "queue": null,
+ "queue": {
+  "slug": "love-you-bye",
+  "premise": "said love you bye to the boss; he becomes his dad; sandwich; ID badge in a frame; Who was that?",
+  "caption": "He cut the crusts off. 😭🥪\nHave you ever said \"love you\" to the wrong person?\n\n#awkward #officelife #corporatehumor #relatable #inthistown",
+  "video_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/love-you-bye/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/love-you-bye/cover.jpg"
+ },
  "posted": [
   {
    "slug": "shadow-rule",
@@ -36,16 +42,23 @@
    "media_id": "17923472733495496",
    "at": "2027-01-01T15:45Z",
    "owner_feedback": "liked it, 30% funny"
+  },
+  {
+   "slug": "last-search",
+   "premise": "your last Google search floats over your head; jeans in dishwasher; date; waiter is the ex; In shoes",
+   "media_id": "17919443418574371",
+   "at": "2027-01-02T12:20Z"
   }
  ],
  "learned": [
   "Owner: list-of-one-liners reels (job-security, corporate-ladder) felt like AI slop, 0% funny. One story with suspense (last-touched) was liked, 30% funny. More laughs per shot wanted.",
-  "Owner sees every reel before it is posted."
+  "Owner (Jan 2): work hard, hilarious with emotions, not AI slop. Automatic posting every 2 hours approved, no need to ask each time."
  ],
  "held": [
   {
    "slug": "bandwidth",
    "note": "old list style, owner did not like that style. Do not post."
   }
- ]
+ ],
+ "story_bank_used": []
 }

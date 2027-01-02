@@ -38,7 +38,7 @@ def voice():
         print(f"{i:2d} {l['t0']:6.2f} {l['v']} {l['text']}  => heard: {h}")
     n=sum(len(l['text'].split()) for l in L);print(f'length {D}s  words {n}  {n/T:.2f} words/s (target 3.6-4.5)')
 def bundle():
-    src=open(f'{K}/engine_a.js').read()+'\n// ==== episode\n'+open(f'{EPD}/scenes.js').read()+'\n'+open(f'{K}/engine_b.js').read()
+    src=open(f'{K}/engine_a.js').read()+'\n// ==== episode (own scope, so its names never clash with the engine)\nconst {build,thumbScene}=(()=>{\n'+open(f'{EPD}/scenes.js').read()+'\nreturn {build,thumbScene}})();\n'+open(f'{K}/engine_b.js').read()
     open(f'{K}/.{slug}.js','w').write(src);run(f'cd {K} && npx esbuild .{slug}.js --bundle --outfile=build/{slug}/b.js --log-level=warning && rm .{slug}.js')
     open(f'{B}/index.html','w').write('<!doctype html><body style="margin:0"><script src="b.js"></script>')
 class Page:
@@ -87,7 +87,7 @@ def audio():
     FX=dict(whoosh=(lambda:flt(ns(.3),[400,3200],'band')*np.sin(np.pi*T(.3)/.3)**2,.1),knock=(lambda:flt(ns(.16),900)*np.exp(-T(.16)*40)*2+np.sin(2*np.pi*170*T(.16))*np.exp(-T(.16)*30),.2),step=(lambda:flt(ns(.09),900)*np.exp(-T(.09)*55),.3),stomp=(lambda:thump(70,.35)+flt(ns(.35),700)*np.exp(-T(.35)*22),.5),
      pop=(lambda:np.sin(2*np.pi*(500*T(.09)+2600*T(.09)**2))*np.exp(-T(.09)*35),.14),bell=(bell,.1),ding=(lambda:bell(1760,.6),.1),chime=(lambda:np.concatenate([bell(880,.14),bell(1174.7,.9)]),.12),servo=(lambda:np.sin(2*np.pi*(420*T(.26)+1500*T(.26)**2))*np.sin(np.pi*T(.26)/.26)*.5,.22),boing=(lambda:np.sin(2*np.pi*(220*T(.3)+50*np.sin(2*np.pi*12*T(.3))/12))*np.exp(-T(.3)*10),.12),
      sting=(lambda:sum(np.sin(2*np.pi*f*T(1.6)+3*np.sin(2*np.pi*5.5*T(1.6))) for f in(233,247,349,370))*np.exp(-T(1.6)*1.8)*.25+np.sin(2*np.pi*49*T(1.6))*np.exp(-T(1.6)*2)*.8,.2),riser=(lambda:(np.sin(2*np.pi*(110*T(.9)+178*T(.9)**2))*.5+flt(ns(.9),[800,4000],'band')*.6)*(T(.9)/.9)**2.2,.16),powerdown=(lambda:np.sin(2*np.pi*(500*T(.9)-240*T(.9)**2))*np.exp(-T(.9)*2.2),.14),
-     squeak=(lambda:np.sin(2*np.pi*(900*T(.16)+2500*T(.16)**2))*np.sin(np.pi*T(.16)/.16),.1),snore=(lambda:flt(ns(.8),[90,420],'band')*np.sin(np.pi*T(.8)/.8)**2*(1+.8*np.sin(2*np.pi*26*T(.8))),.5),creak=(lambda:flt(np.sign(np.sin(2*np.pi*np.cumsum(np.interp(T(.7),[0,.3,.7],[28,60,38]))/sr)),[500,2200],'band')*np.sin(np.pi*T(.7)/.7),.16),ring=(lambda:(np.sin(2*np.pi*880*T(.7))+np.sin(2*np.pi*1100*T(.7)))*(np.sin(2*np.pi*22*T(.7))>0)*np.exp(-T(.7)*1.5),.07),heart=(lambda:np.pad(thump(52,.25),(0,int(.2*sr)))+np.pad(thump(46,.25),(int(.2*sr),0))*.7,.34),shutter=(lambda:flt(ns(.12),[1500,7000],'band')*(np.exp(-T(.12)*60)+np.exp(-np.abs(T(.12)-.07)*150)),.3),cash=(lambda:np.concatenate([bell(1568,.08),bell(2093,.6)]),.1),fanfare=(lambda:sum(np.pad(pl(f,.5),(int(i*.12*sr),int((5-i)*.12*sr))) for i,f in enumerate((523.3,587.3,659.3,784,880,1046.5))),.1),type=(lambda:flt(ns(.03),2500,'high')*np.exp(-T(.03)*120),.12))
+     squeak=(lambda:np.sin(2*np.pi*(900*T(.16)+2500*T(.16)**2))*np.sin(np.pi*T(.16)/.16),.1),snore=(lambda:flt(ns(.8),[90,420],'band')*np.sin(np.pi*T(.8)/.8)**2*(1+.8*np.sin(2*np.pi*26*T(.8))),.5),creak=(lambda:flt(np.sign(np.sin(2*np.pi*np.cumsum(np.interp(T(.7),[0,.3,.7],[28,60,38]))/sr)),[500,2200],'band')*np.sin(np.pi*T(.7)/.7),.16),ring=(lambda:(np.sin(2*np.pi*880*T(.7))+np.sin(2*np.pi*1100*T(.7)))*(np.sin(2*np.pi*22*T(.7))>0)*np.exp(-T(.7)*1.5),.07),heart=(lambda:np.pad(thump(52,.25),(0,int(.2*sr)))+np.pad(thump(46,.25),(int(.2*sr),0))*.7,.34),shutter=(lambda:flt(ns(.12),[1500,7000],'band')*(np.exp(-T(.12)*60)+np.exp(-np.abs(T(.12)-.07)*150)),.3),crickets=(lambda:np.sin(2*np.pi*4300*T(1.3))*(np.sin(2*np.pi*36*T(1.3))>0)*(np.sin(2*np.pi*2.1*T(1.3))>.1),.035),bikebell=(lambda:np.concatenate([bell(2300,.16),bell(2300,.5)]),.09),splat=(lambda:flt(ns(.18),[200,1400],'band')*np.exp(-T(.18)*28),.5),cash=(lambda:np.concatenate([bell(1568,.08),bell(2093,.6)]),.1),fanfare=(lambda:sum(np.pad(pl(f,.5),(int(i*.12*sr),int((5-i)*.12*sr))) for i,f in enumerate((523.3,587.3,659.3,784,880,1046.5))),.1),type=(lambda:flt(ns(.03),2500,'high')*np.exp(-T(.03)*120),.12))
     # instruments: saw(freq, seconds) is a bowed/blown note; triangle, orch (big chord), sad (slow minor phrase), jazz (swing riff), march (oom-pah with brass)
     def saw(f,d,c=2600,vib=5.5,a=.06):
         t=T(d);ph=2*np.pi*f*t+.25*np.sin(2*np.pi*vib*t);return flt(sum(np.sin(ph*m)/m for m in range(1,9)),c)*np.minimum(1,t/a)*np.minimum(1,(d-t)/(.35*d))*.3
@@ -102,11 +102,16 @@ def audio():
     FX['march']=(lambda:seq([(i*.44,saw(f,.24,700,0,.02)*1.4) for i,f in enumerate((98,73.4,98,73.4))]+[(i*.44+.22,saw(f,.14,1800,0,.01)*.6) for i in range(4) for f in(196,246.9,293.7)]+[(t0,saw(f,d,3200,5,.02)) for t0,f,d in((0,587.3,.22),(.22,587.3,.1),(.33,659.3,.1),(.44,784,.4),(.88,659.3,.22),(1.1,587.3,.22),(1.32,784,.4))],1.8),.15)
     at=lambda q:LN[q[0]][q[1]]+(q[2] if len(q)>2 else 0);quiet=[(at(a),at(b)) for a,b in SC.get('hush',[])]
     bass=[130.8,0,164.8,0,110,0,146.8,0,98,0,130.8,0,98,0,123.5,0];mel=[0,0,523.3,0,659.3,0,0,784,0,0,587.3,0,493.9,0,0,0];key=2**(SC.get('key',0)/12);beat=SC.get('beat',.19);x=.05;k=0
+    softs=[(at(a),at(b)) for a,b in SC.get('soft',[])]
+    for a,b in softs:
+        for i,z in enumerate(np.arange(a,b-.3,.42)):
+            c=[(261.6,329.6,392,523.3),(220,261.6,329.6,440),(174.6,220,261.6,349.2),(196,246.9,293.7,392)][(i//8)%4];f=c[[0,2,1,3,2,1,3,2][i%8]];put(mus,z,sum(np.sin(2*np.pi*f*m*T(1.6))*g*np.exp(-T(1.6)*q) for m,g,q in((1,1,2.4),(2,.3,3.6),(3,.1,5))),.085)
+            if i%8==0:put(mus,z,np.sin(2*np.pi*c[0]/2*T(3))*np.exp(-T(3)*1.1),.1)
     tens=[(at(a),at(b)) for a,b in SC.get('tense',[])]
     for a,b in tens:
         m=int((b-a)*sr);q=np.arange(m)/sr;e=np.minimum(1,np.minimum(q/.3,(q[-1]-q)/.15));put(mus,a,(np.sin(2*np.pi*55*q)+.6*np.sin(2*np.pi*82.4*q+.6*np.sin(2*np.pi*.7*q))+.25*np.sin(2*np.pi*116.5*q)*(.5+.5*np.sin(2*np.pi*.45*q)))*e,.042)
         for i,z in enumerate(np.arange(a,b-.1,.5)):put(mus,z,flt(ns(.04),[1800,5200] if i%2 else [1200,3600],'band')*np.exp(-T(.04)*110),.13)
-    quiet=quiet+tens
+    quiet=quiet+tens+softs
     while x<D-.5:
         if not any(a<=x<=b for a,b in quiet):
             f=bass[k%16];f and put(mus,x,pl(f*key,.5),.2);f=mel[(k+(k//32)*3)%16];f and put(mus,x,pl(f*key,.35),.05)
