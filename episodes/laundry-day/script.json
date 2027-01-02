@@ -1,0 +1,177 @@
+{
+ "title": "Two Socks In Love 🧦💔 #shorts",
+ "caption": "He only had one job. Don't let go. 🧦💔\n\nNow you know where the other sock went.\n\nHow many single socks do you have at home? Be honest. 👇\n\n#sock #lovestory #animation #funny #sadstory",
+ "thumb": [
+  "DON'T",
+  "LET GO",
+  "#ffe600"
+ ],
+ "cast": {
+  "O": {
+   "voice": "am_puck",
+   "speed": 1.08,
+   "pitch": 1.17
+  },
+  "o": {
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 1.26,
+   "gain": 1.25
+  },
+  "P": {
+   "voice": "af_heart",
+   "speed": 1.05,
+   "pitch": 1.17
+  },
+  "p": {
+   "voice": "af_heart",
+   "speed": 1.12,
+   "pitch": 1.24,
+   "gain": 1.25
+  },
+  "S": {
+   "voice": "bm_george",
+   "speed": 1.0,
+   "pitch": 0.93
+  },
+  "G": {
+   "voice": "am_onyx",
+   "speed": 0.95,
+   "pitch": 0.95
+  },
+  "T": {
+   "voice": "am_onyx",
+   "speed": 0.85,
+   "pitch": 0.9
+  }
+ },
+ "accent": [
+  "P",
+  "p"
+ ],
+ "key": 2,
+ "beat": 0.165,
+ "lines": [
+  {
+   "v": "p",
+   "text": "Water! Water!",
+   "gap": 0.1
+  },
+  {
+   "v": "O",
+   "text": "Hold my hand. Don't let go.",
+   "gap": 0.1
+  },
+  {
+   "v": "X",
+   "dur": 0.8,
+   "gap": 0.05
+  },
+  {
+   "v": "p",
+   "text": "I'm slipping!",
+   "gap": 0.1
+  },
+  {
+   "v": "o",
+   "text": "No, no, no!",
+   "gap": 0.05
+  },
+  {
+   "v": "X",
+   "dur": 1.1,
+   "gap": 0.05
+  },
+  {
+   "v": "O",
+   "text": "Pip?",
+   "gap": 0.45
+  },
+  {
+   "v": "S",
+   "text": "Nobody goes back, son.",
+   "gap": 0.3
+  },
+  {
+   "v": "O",
+   "text": "I do.",
+   "gap": 0.15
+  },
+  {
+   "v": "X",
+   "dur": 1.5,
+   "gap": 0.05
+  },
+  {
+   "v": "X",
+   "dur": 1.9,
+   "gap": 0.05
+  },
+  {
+   "v": "G",
+   "text": "Hi. I'm Gary. I'm damp.",
+   "gap": 0.35
+  },
+  {
+   "v": "P",
+   "text": "Ollie...",
+   "gap": 0.5
+  },
+  {
+   "v": "S",
+   "text": "Everybody, pull!",
+   "gap": 0.1
+  },
+  {
+   "v": "X",
+   "dur": 1.3,
+   "gap": 0.05
+  },
+  {
+   "v": "o",
+   "text": "I'm coming, Pip!",
+   "gap": 0.35
+  },
+  {
+   "v": "X",
+   "dur": 1.0,
+   "gap": 0.05
+  },
+  {
+   "v": "o",
+   "text": "Vacuum!",
+   "gap": 0.1
+  },
+  {
+   "v": "X",
+   "dur": 2.2,
+   "gap": 0.05
+  },
+  {
+   "v": "P",
+   "text": "Ollie?",
+   "gap": 0.5
+  },
+  {
+   "v": "O",
+   "text": "I got a hole.",
+   "gap": 0.45
+  },
+  {
+   "v": "P",
+   "text": "I love the hole.",
+   "gap": 0.9
+  },
+  {
+   "v": "P",
+   "text": "Ollie, who is that?",
+   "gap": 0.5
+  },
+  {
+   "v": "T",
+   "text": "Hi.",
+   "gap": 0.1
+  }
+ ],
+ "tail": 1.5
+}

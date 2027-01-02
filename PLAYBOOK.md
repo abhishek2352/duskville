@@ -74,7 +74,7 @@ When the bank runs low, add new ones in the same spirit. Start from things peopl
 Good examples to study: `episodes/love-you-bye/` (funny, then moving, then funny), `episodes/last-touched/` (suspense), `episodes/last-search/` (a joke in every shot). Do not copy job-security or corporate-ladder; that is the old style. You can reuse their sets, props and camera numbers: the restaurant is in last-search, the corner office, desk, photo frame and bike in love-you-bye, the old computer, bed and family photos in last-touched.
 
 ## 3b. Heart reels (the second kind we make)
-On 2 January the owner sent a reel with 1.5 million likes and said LEARN. It was a love story with a mystery, not a comedy. Our own best performer is also our one suspense story. Rotate the three kinds (see the end of 3c). Write `kind` (comedy, heart, tiny) on every reel in `state.json`, and look there to see which is next. Study `episodes/wrong-number/`: it is the model.
+On 2 January the owner sent a reel with 1.5 million likes and said LEARN. It was a love story with a mystery, not a comedy. Our own best performer is also our one suspense story. Rotate the three kinds (see the end of 3c). Write `kind` (comedy, heart, tiny) on every reel in `state.json`, and look there to see which is next. **Warning:** our first one, `wrong-number`, was rejected by the owner as BORING: 70 seconds of two people standing and talking on a phone. So: max 50 seconds, max 120 words, something physical happens in every shot, no scene where people only talk.
 
 What made that reel work, and how we use it (never its story, characters, titles or lines):
 1. **First sentence: an impossible rule about someone he loves, said plainly.** "Every night at seven, my wife calls me from eight years ago." Seven to fourteen words. It must raise a question by itself.
@@ -85,7 +85,7 @@ What made that reel work, and how we use it (never its story, characters, titles
 6. **The goodbye.** Shortest lines in the script. Silence. Tears on a close-up.
 7. **The twist turns everything you just saw around,** and it is fair: 2-4 clues were in plain sight from the first shot (a hat on the wall, two mugs, a second coat). Never explain them. People watch again to find them, and argue in the comments.
 8. **Last line opens a new question and hurts a little.** "Why is he crying?" Then a silent close-up. No moral, no "follow for part 2" in the voice.
-Length 60-85 seconds, 200-260 words. Music: gentle while it is cute, `soft` for the feeling, `tense` for the last turn, silence on the two hardest lines.
+Length 40-50 seconds, 90-120 words. Music: gentle while it is cute, `soft` for the feeling, `tense` for the last turn, silence on the two hardest lines.
 
 How it looks:
 - Use the expressive characters: `person({eye:'#7a3e1e',lash:1,brow:'#2a1a22',style:'bob'|'bobbun'|'mop',clip:0xff4d6a,...})`. Extra faces: `sad cry crytalk shutcry sadsmile laugh sleep tired`. Only for people with `eye`. Use warm hair colours, not near-black.
@@ -161,7 +161,7 @@ python3 kit/make.py publish <slug>  # uploads to the throwaway `media` branch, p
 ```
 
 ## 6. Checks before publishing. Fix anything that fails
-- Voice: every line heard correctly (fix odd words with `say`), 42-58 s for comedy or 60-85 s for heart reels, 3.3-4.5 words per second including pauses.
+- Voice: every line heard correctly (fix odd words with `say`), 42-58 s for comedy or 40-50 s for heart reels, 3.3-4.5 words per second including pauses.
 - LOOK at sheet.jpg: no cropped heads, nobody inside furniture, mouths visible, text readable, hero recognisable, hook visible in shot 1.
 - LOOK at cover.jpg: 2-5 words, readable when tiny, one clear funny picture.
 - LOOK at check.jpg after rendering. `render` prints the length check.

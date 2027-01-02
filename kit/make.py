@@ -103,6 +103,10 @@ def audio():
     FX['march']=(lambda:seq([(i*.44,saw(f,.24,700,0,.02)*1.4) for i,f in enumerate((98,73.4,98,73.4))]+[(i*.44+.22,saw(f,.14,1800,0,.01)*.6) for i in range(4) for f in(196,246.9,293.7)]+[(t0,saw(f,d,3200,5,.02)) for t0,f,d in((0,587.3,.22),(.22,587.3,.1),(.33,659.3,.1),(.44,784,.4),(.88,659.3,.22),(1.1,587.3,.22),(1.32,784,.4))],1.8),.15)
     FX['slurp']=(lambda:flt(ns(.55),[700,2600],'band')*(.55+.45*np.sin(2*np.pi*(24*T(.55)+20*T(.55)**2)))*(T(.55)/.55)**.7*np.minimum(1,(.55-T(.55))/.05),.3)  # somebody drinks soup
     FX['roar']=(lambda:flt(np.sign(np.sin(2*np.pi*np.cumsum(np.interp(T(.8),[0,.15,.8],[150,290,120])+18*np.sin(2*np.pi*27*T(.8)))/sr)),[250,1900],'band')*np.sin(np.pi*(T(.8)/.8)**.6),.16)  # small toy dinosaur
+    FX['motor']=(lambda:(np.sign(np.sin(2*np.pi*(92+4*np.sin(2*np.pi*3*T(1.1)))*T(1.1)))*.35+flt(ns(1.1),[300,2600],'band')*.9)*np.minimum(1,T(1.1)/.12)*np.minimum(1,(1.1-T(1.1))/.12),.1)  # vacuum cleaner, repeat every 1.0
+    FX['rip']=(lambda:flt(ns(.38),[900,5200],'band')*(.35+.65*(np.sin(2*np.pi*58*T(.38))>0))*np.exp(-T(.38)*3),.3)
+    FX['bubbles']=(lambda:seq([(i*.085+.03*np.sin(i*7),np.sin(2*np.pi*((380+130*(i*5%7))*T(.07)+2600*T(.07)**2))*np.sin(np.pi*T(.07)/.07)) for i in range(9)],.85),.1)
+    FX['wash']=(lambda:flt(ns(1.2),[120,900],'band')*(.6+.4*np.sin(2*np.pi*1.7*T(1.2)))*np.minimum(1,T(1.2)/.15)*np.minimum(1,(1.2-T(1.2))/.15),.22)  # water going round, repeat every 1.0
     at=lambda q:LN[q[0]][q[1]]+(q[2] if len(q)>2 else 0);quiet=[(at(a),at(b)) for a,b in SC.get('hush',[])]
     bass=[130.8,0,164.8,0,110,0,146.8,0,98,0,130.8,0,98,0,123.5,0];mel=[0,0,523.3,0,659.3,0,0,784,0,0,587.3,0,493.9,0,0,0];key=2**(SC.get('key',0)/12);beat=SC.get('beat',.19);x=.05;k=0
     softs=[(at(a),at(b)) for a,b in SC.get('soft',[])]

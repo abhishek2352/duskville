@@ -80,7 +80,8 @@
   "Owner: list-of-one-liners reels (job-security, corporate-ladder) felt like AI slop, 0% funny. One story with suspense (last-touched) was liked, 30% funny. More laughs per shot wanted.",
   "Owner (Jan 2): work hard, hilarious with emotions, not AI slop. Automatic posting every 2 hours approved, no need to ask each time.",
   "Owner (Jan 2 night): learn from the 1.5M-like love story with a twist. Alternate comedy and heart reels (PLAYBOOK 3b).",
-  "Owner (Jan 3, 00:00): second reference, two kitchen objects in love, 563K likes in 6 h. New kind 'tiny' (PLAYBOOK 3c), new helper thing(). Next reel to make: heart or tiny, not comedy."
+  "Owner (Jan 3, 00:00): second reference, two kitchen objects in love, 563K likes in 6 h. New kind 'tiny' (PLAYBOOK 3c), new helper thing(). Next reel to make: heart or tiny, not comedy.",
+  "Owner, Jan 3: wrong-number is BORING. Talking heads are out. Every shot needs a physical event; danger in second 1; under 45 s; few words. Tiny hearts first; heart reels only if things happen on screen, max 50 s."
  ],
  "held": [
   {
@@ -100,7 +101,11 @@
  "reserved": [
   {
    "slug": "wrong-number",
-   "note": "Finished heart reel on branch flagship. The owner decides when it is posted. Do not post it, do not make another story with phone calls from the past."
+   "note": "Rejected by the owner ('boring': two people standing and talking for 70 s). Do not post."
+  },
+  {
+   "slug": "laundry-day",
+   "note": "Tiny hearts seed 1 (two socks) is being made by the owner's main session. Pick another seed."
   }
  ]
 }
