@@ -1,12 +1,5 @@
 {
- "queue": {
-  "slug": "same-way",
-  "premise": "says goodbye to a stranger, then both walk the same way; 'this is me' at a random house, soup with the Hendersons; he is mom's new boyfriend with a dinosaur for 'the shy son'; I'm 27; Well. This is me.",
-  "caption": "They moved over. 😭🍲\nHow many times have you said goodbye to the same person?\n\n#awkward #relatable #introvert #storytime #funny",
-  "video_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/reel.mp4",
-  "cover_url": "https://raw.githubusercontent.com/abhishek2352/duskville/media/same-way/cover.jpg",
-  "kind": "comedy"
- },
+ "queue": null,
  "posted": [
   {
    "slug": "shadow-rule",
@@ -73,6 +66,14 @@
    "media_id": "17950832793387446",
    "permalink": "https://www.instagram.com/reel/Dhs06hFhF4c/",
    "at": "2027-01-02T16:40Z",
+   "kind": "comedy"
+  },
+  {
+   "slug": "same-way",
+   "premise": "says goodbye to a stranger, then both walk the same way; 'this is me' at a random house, soup with the Hendersons; he is mom's new boyfriend with a dinosaur for 'the shy son'; I'm 27; Well. This is me.",
+   "media_id": "18088557035533456",
+   "permalink": "https://www.instagram.com/reel/DhtCmuUh3xQ/",
+   "at": "2027-01-02T18:40Z",
    "kind": "comedy"
   }
  ],
